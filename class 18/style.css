@@ -1,0 +1,85 @@
+nav{
+    background: #1C1E53;
+}
+a{
+    text-decoration: none;
+}
+.nav-btn{
+    border: 2px solid rgba(244, 246, 252, 0.2);
+    border-radius: 41px;
+    color: white;
+    padding: 16px 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-left: 48px;
+    transition: .6s;
+}
+.nav-btn:hover{
+    background: #FCD980;
+    color: black;
+}
+.navbar-nav{
+    column-gap: 32px;
+}
+.nav-link{
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #BBBBCB;
+    transition: .4s;
+}
+.nav-link:hover{
+    color: green;
+}
+/* ===========================
+        navbar part end
+============================== */
+
+.banner{
+    background: #1C1E53;
+    padding: 126px 0px;
+}
+.banner h1{
+    font-size: 54px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    padding-bottom: 24px;
+
+}
+ 
+
+.banner p{
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: rgb(255, 255, 255, .70);
+   line-height: 28px;
+   width: 562px;
+   padding-bottom: 48px;
+}
+.banner .banner-btn{
+    background: #FCD980;
+    border:1px solid transparent ;
+    border-radius: 41px;
+    color: rgb(0, 0, 0);
+    padding: 16px 56px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    transition: .4s;
+}
+.banner .banner-btn:hover{
+    background: transparent;
+    border-color: #FCD980;
+    color: #FCD980;
+}
+
+
+
+
+
+
+
+
